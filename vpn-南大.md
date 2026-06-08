@@ -16,7 +16,7 @@
 
 ## 服务器
 | 项目 | 信息 |
-|------|------|
+|------|------| 
 | 账号 | `17768227072` |
 | 密码 | `kz$2dru4CC12` |
 | 服务器密码 | `ubuntu/nju@12345` |
@@ -26,3 +26,7 @@
 https://search.nju.edu.cn/#?keyword=&searchType=zh
 20251201221
 Sudy@12344
+
+TEST00001/Nju#wsx123
+TEST00002/Nju#wsx123
+TEST00003/q@9oOl9o
