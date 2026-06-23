@@ -1,65 +1,51 @@
 {
-  "appId": "webplus",
-  "resType": "article",
-  "extId": "c11931a110367",
-  "articleId": "110367",
-  "title": "致公党华理支部被评为致公党上海市委先进集体;赫崇衡被评为先进个>人",
-  "url": "http://tzb.ecust.edu.cn/2010/1213/c11931a110367/page.htm",
-  "siteId": 37,
-  "siteName": "统战部",
-  "visitors": [
-    "0"
-  ],
-  "columnId": 11931,
-  "columnName": "人物风采",
-  "columnPath": "/统战部/2020新版/人物风采",
-  "linkUrl": "",
-  "shortTitle": "",
-  "auxiliaryTitle": "",
-  "subTitle": "",
-  "keywords": null,
-  "creatorName": "管理员",
-  "summary": "",
-  "publishTime": 1292204440000,
-  "publisherName": "tzbjs",
-  "publishOrgName": "统战部",
-  "coverImage": "http://tzb.ecust.edu.cn/_upload/article/images/fa/df/299ed0b44c51adf923f8d455896f/dfd7820c-552b-4a91-a8f7-e5d11e4dac25.jpg",
-  "createTime": 1292204344000,
-  "author": "吴海霞",
-  "visitCount": 162,
-  "lastModifyTime": 1778478612695,
-  "typeName": "",
-  "source": "统战部",
-  "category": "",
-  "isDeleted": false,
-  "opened": true,
-  "attachments": [
-    {
-      "name": "dfd7820c-552b-4a91-a8f7-e5d11e4dac25",
-      "suffix": "jpg",
-      "type": "image",
-      "filePath": "/_upload/article/images/fa/df/299ed0b44c51adf923f8d455896f/dfd7820c-552b-4a91-a8f7-e5d11e4dac25.jpg",
-      "url": "http://tzb.ecust.edu.cn/_upload/article/images/fa/df/299ed0b44c51adf923f8d455896f/dfd7820c-552b-4a91-a8f7-e5d11e4dac25.jpg",
-      "resUrl": "/_upload/article/images/fa/df/299ed0b44c51adf923f8d455896f/dfd7820c-552b-4a91-a8f7-e5d11e4dac25.jpg"
-    },
-    {
-      "name": "93f834da-ee0a-499e-ad14-a762f5491983",
-      "suffix": "jpg",
-      "type": "image",
-      "filePath": "/_upload/article/images/27/ea/093e7e854d1bbad66d06d669063b/93f834da-ee0a-499e-ad14-a762f5491983.jpg",
-      "url": "http://tzb.ecust.edu.cn/_upload/article/images/27/ea/093e7e854d1bbad66d06d669063b/93f834da-ee0a-499e-ad14-a762f5491983.jpg",
-      "resUrl": "/_upload/article/images/27/ea/093e7e854d1bbad66d06d669063b/93f834da-ee0a-499e-ad14-a762f5491983.jpg"
-    },
-    {
-      "name": "dfd7820c-552b-4a91-a8f7-e5d11e4dac25",
-      "suffix": "jpg",
-      "type": "image",
-      "filePath": "/_upload/article/images/27/ea/093e7e854d1bbad66d06d669063b/dfd7820c-552b-4a91-a8f7-e5d11e4dac25.jpg",
-      "url": "http://tzb.ecust.edu.cn/_upload/article/images/27/ea/093e7e854d1bbad66d06d669063b/dfd7820c-552b-4a91-a8f7-e5d11e4dac25.jpg",
-      "resUrl": "/_upload/article/images/27/ea/093e7e854d1bbad66d06d669063b/dfd7820c-552b-4a91-a8f7-e5d11e4dac25.jpg"
+  "resultCode": 0,
+  "errorMsg": null,
+  "result": {
+    "data": [
+      {
+        "highlight": {},
+        "score": "NaN",
+        "similar": [],
+        "hit": 1,
+        "_source": {
+          "app": "bsdt",
+          "appType": "网络信息,",
+          "appUrl": "https://v.ruc.edu.cn/servcenter/front/form/draw/8990",
+          "authGroups": [
+            "g:gro_bks",
+            "g:gro_yjs",
+            "g:gro_bss"
+          ],
+          "clickNum": 7,
+          "content": "VPN相关问题 VPN相关问题   VPN相关问题   https://v.ruc.edu.cn/servcenter/front/form/draw/8990 工作日、节假日 承诺件 —— 1个工作日 无   线上办理 线上办理地址：https://v.ruc.edu.cn/servcenter/front/form/draw/8990  62514515 周一 周二 周三 周四 周五08:00 - 11:30 14:00 - 17:00均可接听 无 Q：绑定手机号时收不到短信验证码?A：手机端不支持绑定手机号操作，需要在电脑端操作绑定。Q：登录时提示用户名或密码错误A：请更改微人大密码为强密码后重试。若仍显示用户名或密码错误，请确认登录使用的学工号是否为在校状态，非在校状态无法登录vpn。如确认在校，请联系its（服务电话010-62516251）进行咨询。Q：需要更换绑定手机号A：请提交vpn相关问题表单https://v.ruc.edu.cn/servcenter/front/form/draw/8990说明账号需更改VPN绑定手机号。  线上办理 10301   信息技术中心 ",
+          "coverImage": "https://my.ruc.edu.cn/sopplus/_upload/appstore/cdda62f4-d4bb-42ba-8b0e-4a1bd4af538c/res/icon/icon.png",
+          "descriptionDetail": "<p>\t<img src=\"/ywtbapi/rhmhUpload/serviceAttachments/c9213163a5748754be098e05f935ef5bed21739ffa644132792373ddac1fe6b0.png\" alt=\"\" data-href=\"\" style=\"\"/></p>",
+          "iconUrl": "https://my.ruc.edu.cn/sopplus/_upload/appstore/cdda62f4-d4bb-42ba-8b0e-4a1bd4af538c/res/icon/icon.png",
+          "id": "270",
+          "keywords": [
+            "VPN相关问题"
+          ],
+          "origin": "",
+          "publishTime": 0,
+          "resType": "application",
+          "serviceVersionId": 268,
+          "siteName": "VPN相关问题",
+          "siteid": "270",
+          "subType": [
+            "nodecay"
+          ],
+          "targetOs": "2",
+          "title": "VPN相关问题",
+          "url": "/#/details?id=268"
+        },
+        "_id": "2065617"
+      }
+    ],
+    "total": 1,
+    "bizMsg": {
+      "boostTerms": null,
+      "segs": null
     }
-  ],
-  "documentNumber": "",
-  "hashValue": "bf2419429ecd79da",
-  "exactType": []
+  }
 }

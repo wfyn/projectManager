@@ -26,9 +26,9 @@
   {
     "contenthub-server": {
       "projectPath": "F:\\sudytech\\contenthub-server",
-      "commitHash": "482c2a48",
-      "sourceBaseDir": "F:\\sudytech\\contenthub- server\\02src\\target\\contenthub-server-1.0",
-      "outputDir": "F:\\sudytech\\outClass\\contenthub\\v1\\ROOT"
+      "commitHash": "0545d79b",
+      "sourceBaseDir": "F:\\sudytech\\contenthub-server\\02src\\target\\contenthub-server-1.0",
+      "outputDir": "F:\\sudytech\\outClass\\contenthub\\v5\\ROOT"
     }
   },
   {
@@ -42,9 +42,9 @@
   {
     "3.0.8.1": {
       "projectPath": "F:\\sudytech\\webpluspro\\3.0.8",
-      "commitHash": "e1ab8d23",
+      "commitHash": "6ed23a27",
       "sourceBaseDir": "F:\\sudytech\\webpluspro\\3.0.8\\02src\\target\\webpluspro-3.0.8.1",
-      "outputDir": "F:\\sudytech\\outClass\\guojihua\\v1\\ROOT"
+      "outputDir": "F:\\sudytech\\outClass\\11\\v1\\ROOT"
     }
   },
   {
