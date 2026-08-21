@@ -2,9 +2,9 @@
   {
     "5.0.1.5": {
       "projectPath": "F:\\sudytech\\webpluspro\\5.0.1.5",
-      "commitHash": "0cebaf16",
+      "commitHash": "20e7321b",
       "sourceBaseDir": "F:\\sudytech\\webpluspro\\5.0.1.5\\02src\\target\\webpluspro-5.0.1.5",
-      "outputDir": "F:\\sudytech\\outClass\\zju\\push001\\ROOT"
+      "outputDir": "F:\\sudytech\\outClass\\zju\\push002\\ROOT"
     }
   },
   {
@@ -16,19 +16,27 @@
     }
   } ,
   {
+    "3.0.7.7": {
+      "projectPath": "F:\\sudytech\\webpluspro\\3.0.7.7",
+      "commitHash": "a5e77e17",
+      "sourceBaseDir": "F:\\sudytech\\webpluspro\\3.0.7.7\\02src\\target\\webpluspro-3.0.7.6",
+      "outputDir": "F:\\sudytech\\outClass\\yubei\\v3\\ROOT"
+    }
+  } ,
+  {
     "3.0.8": {
       "projectPath": "F:\\sudytech\\webpluspro\\3.0.8",
-      "commitHash": "e1ab8d23",
-      "sourceBaseDir": "F:\\sudytech\\webpluspro\\3.0.8\\02src\\target\\webpluspro-3.0.8",
-      "outputDir": "F:\\sudytech\\outClass\\guojihua\\v32\\ROOT"
+      "commitHash": "6b34b5d6",
+      "sourceBaseDir": "F:\\sudytech\\webpluspro\\3.0.8\\02src\\target\\webpluspro-3.0.9",
+      "outputDir": "F:\\sudytech\\outClass\\sssfz\\v1\\ROOT"
     }
   },
   {
     "contenthub-server": {
       "projectPath": "F:\\sudytech\\contenthub-server",
-      "commitHash": "70874f59",
+      "commitHash": "e3a1ba2b",
       "sourceBaseDir": "F:\\sudytech\\contenthub-server\\02src\\target\\contenthub-server-1.0",
-      "outputDir": "F:\\sudytech\\outClass\\contenthub\\suse003\\contentcenter"
+      "outputDir": "F:\\sudytech\\outClass\\contenthub\\common001\\ROOT"
     }
   },
   {
@@ -42,17 +50,17 @@
   {
     "3.0.8.1": {
       "projectPath": "F:\\sudytech\\webpluspro\\3.0.8",
-      "commitHash": "3e457c1a",
+      "commitHash": "627e50d7",
       "sourceBaseDir": "F:\\sudytech\\webpluspro\\3.0.8\\02src\\target\\webpluspro-3.0.8.3",
-      "outputDir": "F:\\sudytech\\outClass\\3.0.8.1\\v3\\ROOT"
+      "outputDir": "F:\\sudytech\\outClass\\3.0.8.1\\v4\\ROOT"
     }
   },
   {
     "fudanyuan": {
       "projectPath": "F:\\sudytech\\subscribe-webplus",
-      "commitHash": "33561515",
+      "commitHash": "76339ae2",
       "sourceBaseDir": "F:\\sudytech\\subscribe-webplus\\02src\\target\\subscribe-fudan-1.0",
-      "outputDir": "F:\\sudytech\\outClass\\fudanyuan\\v1\\ROOT"
+      "outputDir": "F:\\sudytech\\outClass\\fudanyuan\\v2\\ROOT"
     }
   },
   {
@@ -73,9 +81,50 @@
   {
     "3.0.8.12": {
       "projectPath": "F:\\sudytech\\webpluspro\\3.0.8.1",
-      "commitHash": "a64dbf84",
+      "commitHash": "3641d6ef",
       "sourceBaseDir": "F:\\sudytech\\webpluspro\\3.0.8.1\\02src\\target\\webpluspro-3.0.8.1",
-      "outputDir": "F:\\sudytech\\outClass\\3.0.8.12\\v1\\ROOT"
+      "outputDir": "F:\\sudytech\\outClass\\3.0.8.12\\v3\\ROOT"
+    }
+  },
+
+  {
+    "1.8": {
+      "projectPath": "F:\\sudytech\\webpluspro\\1.8.3.5.5.1\\src\\webplus3\\webplus3",
+      "commitHash": "298c4921",
+      "sourceBaseDir": "F:\\sudytech\\webpluspro\\1.8.3.5.5.1\\src\\webplus3\\out\\artifacts\\webplus3_war_exploded",
+      "outputDir": "F:\\sudytech\\outClass\\1.8\\v1\\ROOT"
+    }
+  },
+  {
+    "fudanyuanNew": {
+      "projectPath": "F:\\sudytech\\webpluspro\\subscribe-webplus",
+      "commitHash": "edcc3987",
+      "sourceBaseDir": "F:\\sudytech\\webpluspro\\subscribe-webplus\\02src\\target\\subscribe-fudan-1.0",
+      "outputDir": "F:\\sudytech\\outClass\\fudanyuan\\v2\\ROOT"
+    }
+  },
+  {
+    "3.0.8.4": {
+      "projectPath": "F:\\sudytech\\webpluspro\\3.0.8.4",
+      "commitHash": "062243d0",
+      "sourceBaseDir": "F:\\sudytech\\webpluspro\\3.0.8.4\\02src\\target\\webpluspro-3.0.8.3",
+      "outputDir": "F:\\sudytech\\outClass\\anq\\v12\\ROOT"
+    }
+  },
+  {
+    "3.0.8.2.2": {
+      "projectPath": "F:\\sudytech\\webpluspro\\3.0.8.2.2",
+      "commitHash": "a4237207",
+      "sourceBaseDir": "F:\\sudytech\\webpluspro\\3.0.8.2.2\\02src\\target\\webpluspro-3.0.8.1",
+      "outputDir": "F:\\sudytech\\outClass\\wuhan\\v1\\ROOT"
+    }
+  },
+  {
+    "cmplus": {
+      "projectPath": "F:\\sudytech\\webpluspro\\cmplus",
+      "commitHash": "1b4c23a2",
+      "sourceBaseDir": "F:\\sudytech\\webpluspro\\cmplus\\02src\\target\\webpluspro-3.0.8.1",
+      "outputDir": "F:\\sudytech\\outClass\\cmplus\\v1\\ROOT"
     }
   }
 ]
