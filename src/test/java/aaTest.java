@@ -10,8 +10,8 @@ import java.util.Calendar;
 import java.util.Random;
 
 public class aaTest {
-    private static String APP_ID = "tzgg8c2f2b9b";
-private static String PRIVATE_KEY = "fdd72189f8db4a159a5da700453f926e";
+    private static String APP_ID = "contentCenter";
+private static String PRIVATE_KEY = "contentCenter2026";
 private static String DEFAULT_CHARSET = "UTF-8";
     private static final char[] HEX_DIGITS = new char[]{'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'A', 'B', 'C', 'D', 'E', 'F'};
 
